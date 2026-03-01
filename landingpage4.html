@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+     <style> 
+          * { 
+           font-family: "Segoe UI", 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+           font-weight: : bolder;
+          }
+
+          /* nav section */
+          nav {
+             height: 100px;
+             display: flex;
+             justify-content: space-between;
+             align-items: center;
+             background-color: gold;
+          }
+
+          #menublock,
+          #logoblock{
+            height: 100px;
+            width: 400px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+          }
+          
+          #menublock > a{
+               text-decoration: none;
+               color: black;
+          }
+            
+          #logoblock img{
+               height: 140px;
+          }
+
+          #photoblock {
+               /* viewport height */
+               height: 85vh;
+               background-color: lightgrey;
+               display: flex;
+               justify-content: space-evenly;
+               align-items: center;
+          }
+
+          #left,
+          #right {
+               display: flex;
+               justify-content: space-evenly;
+               align-items: center;
+               height: 500px;
+               width: 500px;
+               background-color: white;
+               border-radius: 30px;
+               box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.5)
+          }
+
+          #photoblock img {
+             height: 500px;
+          }
+     </style>
+</head>
+<body>
+     <nav>
+          <div id="logoblock">
+               <img src="https://images.seeklogo.com/logo-png/28/2/apple-music-logo-png_seeklogo-285057.png" 
+               alt="">
+          </div>
+          <div>
+               <div id="menublock" style="width: 600px">
+                    <a href="">HOME</a>
+                    <a href="">ABOUT</a>
+                    <a href="">CONTACT</a>
+                    <a href="">PROFILE</a>
+          </div>
+     </nav>
+
+     <br />
+
+     <div id="photoblock">
+          <div id="left">
+               <img src="https://static.wikia.nocookie.net/ipod/images/c/c6/AirPods_Max_Lightning_silver_padded.png/revision/latest/thumbnail/width/360/height/450?cb=20240916081804" alt="">
+          </div>
+          <div id="right">
+               <img
+               style="height: 680px"
+               src="https://smvkt.com/cdn/shop/files/Apple-airpods-max-pro-4_345x430_crop_center.webp?v=1715584666"
+               alt=""
+               />
+          </div>
+     </div>
+</body>
+</html>
